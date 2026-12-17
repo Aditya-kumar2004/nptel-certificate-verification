@@ -7,8 +7,8 @@ function copyCertificatesToNptelPaths() {
   return {
     name: "copy-certificates-to-nptel-paths",
     closeBundle() {
-      const certsDir = path.resolve(__dirname, "public/certificates");
-      const distDir = path.resolve(__dirname, "dist");
+      const certsDir = path.resolve(import.meta.dirname, "public/certificates");
+      const distDir = path.resolve(import.meta.dirname, "dist");
       if (!fs.existsSync(certsDir)) return;
 
       for (const file of fs.readdirSync(certsDir)) {
