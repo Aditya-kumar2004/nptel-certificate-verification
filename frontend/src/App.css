@@ -1,0 +1,51 @@
+.page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  width: 100%;
+  background-color: #525659;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.certificate-button {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  box-sizing: content-box;
+  display: inline-block;
+
+  /* Fluidly scales between mobile (156px) and desktop (180px) */
+  width: clamp(156px, 14vw, 180px);
+  max-width: calc(100vw - 64px);
+
+  /* Fluidly scales padding from mobile (10px 20px) to desktop (12px 24px) */
+  padding: clamp(10px, 1vw, 12px) clamp(20px, 2vw, 24px);
+
+  border-radius: 8px;
+  border: none;
+
+  background-color: #3070bf;
+  color: #ffffff;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+
+  font-family: "Times New Roman", Times, serif;
+  /* Fluidly scales text from mobile (16px) to desktop (18px) */
+  font-size: clamp(16px, 1.4vw, 18px);
+  line-height: normal;
+
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.certificate-button:hover {
+  background-color: #265ca0;
+}
+
+.certificate-button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
